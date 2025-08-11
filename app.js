@@ -49,7 +49,7 @@ app.patch('/update/:fileName',(req ,res)=>{
     const FilePath = './uploads/'+FileName
     fs.writeFile(FilePath,FileData,(err)=>{
         if(err){
-            res.send("error")
+            res.send("Error")
         }else{
             res.send("File Updated sucessfully")
         }
